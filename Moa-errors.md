@@ -1,4 +1,4 @@
-The following is the list of errors that are reported to `onErrorAsync` callback
+The following is the list of errors that are reported to `onErrorAsync` callback.
 
 ```Swift
 imageView.moa.onErrorAsync = { error, response in }
