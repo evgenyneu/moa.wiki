@@ -63,7 +63,7 @@ let simulator = MoaSimulator.simulate("35px.jpg")
 simulator.respondWithError()
 ```
 
-Or, one can send error responses to all future requests automatically.
+Alternatively, one can send error responses to all future requests automatically.
 
 ```Swift
 MoaSimulator.autorespondWithError("35px.jpg")
