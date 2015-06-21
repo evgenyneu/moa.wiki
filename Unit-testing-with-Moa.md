@@ -29,3 +29,24 @@ func testDownload() {
   XCTAssertEqual(35, imageView.image!.size.width)
 }
 ```
+
+### Fake
+
+
+```Swift
+// Create simulator to catch downloads of the given image
+let bundle = NSBundle(forClass: self.dynamicType)
+let image =  UIImage(named: "35px.jpg", inBundle: bundle, compatibleWithTraitCollection: nil)!
+let simulator = MoaSimulator.autorespondWithImage("35px.jpg", image: image)
+
+// Download the image
+let imageView = UIImageView()
+imageView.moa.url = "http://site.com/35px.jpg"
+
+// Check the image download has been requested
+XCTAssertEqual(1, simulator.downloaders.count)
+XCTAssertEqual("http://site.com/35px.jpg", simulator.downloaders[0].url)
+
+// Check the image has arrived
+XCTAssertEqual(35, imageView.image!.size.width)
+```
