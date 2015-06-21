@@ -2,7 +2,7 @@ Moa is using Swift 2.0. Here is how to setup the previous version that is compat
 
 **Add source (iOS 7+)**
 
-Simply add [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/master/Distrib/MoaDistrib.swift) file into your Xcode project.
+Simply add [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/1.0.50/Distrib/MoaDistrib.swift) file into your Xcode project.
 
 **Setup with Carthage (iOS 8+)**
 
