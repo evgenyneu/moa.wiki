@@ -55,5 +55,17 @@ XCTAssertEqual(35, imageView.image!.size.width)
 
 ### Testing error responses
 
-One can call `MoaSimulator.autorespondWithError` or `simulator.respondWithError` to simulate error responses.
+```Swift
+let simulator = MoaSimulator.simulate("35px.jpg")
+
+// Image download code ... 
+
+simulator.respondWithError()
+```
+
+Or, one can send error responses to all future requests automatically.
+
+```Swift
+MoaSimulator.autorespondWithError("35px.jpg")
+```
  
