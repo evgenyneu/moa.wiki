@@ -1,4 +1,4 @@
-Moa is using Swift 2.0. Here is how to setup the previous version that is compatible with Swift 1.2 and Xcode 6 projects.
+Moa is written in Swift 2. Here is how to setup the previous version that is compatible with Swift 1.2 and Xcode 6 projects.
 
 **Add source (iOS 7+)**
 
