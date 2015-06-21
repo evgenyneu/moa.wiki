@@ -30,7 +30,7 @@ func testDownload() {
 }
 ```
 
-### Autorespond with image
+### Respond automatically
 
 One can call `MoaSimulator.autorespondWithImage` to automatically respond to all requests with matching URLs.
 
