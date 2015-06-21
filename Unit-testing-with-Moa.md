@@ -52,3 +52,8 @@ XCTAssertEqual("http://site.com/35px.jpg", simulator.downloaders[0].url)
 // Check the image has arrived
 XCTAssertEqual(35, imageView.image!.size.width)
 ```
+
+### Testing error responses
+
+One can call `MoaSimulator.autorespondWithError` or `simulator.respondWithError` to simulate error responses.
+ 
