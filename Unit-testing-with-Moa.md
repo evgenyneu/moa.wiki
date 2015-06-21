@@ -35,10 +35,10 @@ func testDownload() {
 One can call `MoaSimulator.autorespondWithImage` to automatically fake all future requests with matching URLs.
 
 ```Swift
-// Create simulator to catch downloads of the given image
 let bundle = NSBundle(forClass: self.dynamicType)
 let image =  UIImage(named: "35px.jpg", inBundle: bundle, compatibleWithTraitCollection: nil)!
 
+// Autorespond with the given image to all future request
 let simulator = MoaSimulator.autorespondWithImage("35px.jpg", image: image)
 
 // Download the image
