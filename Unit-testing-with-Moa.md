@@ -32,7 +32,7 @@ func testDownload() {
 
 ### Fake future requests
 
-One can call `MoaSimulator.autorespondWithImage` to automatically fake all future request with matching URL.
+One can call `MoaSimulator.autorespondWithImage` to automatically fake all future requests with matching URLs.
 
 ```Swift
 // Create simulator to catch downloads of the given image
