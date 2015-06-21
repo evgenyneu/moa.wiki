@@ -1,4 +1,4 @@
-Here is how to simulate image download in unit tests.
+Here is how to simulate image download in unit tests with Moa.
 
 
 ```Swift
