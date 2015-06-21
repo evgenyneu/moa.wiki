@@ -1,6 +1,5 @@
-Simulates image download in unit tests instead of sending real network requests.
+Here is how to simulats image download in unit tests instead of sending real network requests.
 
-Example:
 
 ```Swift
 override func tearDown() {
