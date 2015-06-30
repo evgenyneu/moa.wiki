@@ -1,7 +1,7 @@
-The following is the list of errors that are reported to `onErrorAsync` callback.
+The following is the list of errors that are reported to `onError` and `onErrorAsync` callbacks.
 
 ```Swift
-imageView.moa.onErrorAsync = { error, response in }
+imageView.moa.onError = { error, response in }
 ```
 
 #### Network error
