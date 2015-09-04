@@ -27,7 +27,7 @@ This logging closure receives four parameters:
 
 ## Logging to console
 
-If you need to quickly log moa activity to console you can use this pre-made closure `MoaConsoleLogger`.
+If you need to quickly log moa activity to console you can use this pre-made function `MoaConsoleLogger`.
 
 ```Swift
 Moa.logger = MoaConsoleLogger
