@@ -9,7 +9,7 @@ Sometimes it is useful to see when exactly images are loaded or to find out why 
 
 ```Swift
 Moa.logger = { logType, url, statusCode, error in
-  switch type {
+  switch logType {
     case .RequestSent: print("GET \(url)")
     case .RequestCancelled: print("Cancelled \(url)")
     case .ResponseSuccess: print("Success \(url)")
