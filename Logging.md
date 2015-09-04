@@ -10,10 +10,17 @@ Sometimes it is useful to see when exactly images are loaded or to find out why 
 ```Swift
 Moa.logger = { logType, url, statusCode, error in
   switch logType {
-    case .RequestSent: print("GET \(url)")
-    case .RequestCancelled: print("Cancelled \(url)")
-    case .ResponseSuccess: print("Success \(url)")
-    case .ResponseError: print("Error \(url) \(error?.localizedDescription)")
+  case .RequestSent: print("GET \(url)")
+  case .RequestCancelled: print("Cancelled \(url)")
+  case .ResponseSuccess: print("Success \(url)")
+  case .ResponseError:
+    var errorDescrition = ""
+        
+    if let error = error {
+      errorDescrition = error.localizedDescription
+    }
+        
+    print("Error \(url) \(errorDescrition)")
   } 
 }
 ```
