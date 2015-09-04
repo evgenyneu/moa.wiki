@@ -18,5 +18,5 @@ This logging closure receives four parameters:
 1. **logType**: A type of the log event. Type: `MoaLogType`. Possible values: `.RequestSent`, `.RequestCancelled`, `.ResponseSuccess`, `.ResponseError`.
 1. **url**: URL of the image request. Type: `String`.
 1. **statusCode**: An HTTP status code where applicable: 200, 404 etc. Type: `Int`.
-1. **error**: Contains an error object. It is nil for all log types except `.ResponseError`. Type: `NSError`. You can use this parameter to get human readable error description by accessing `error.localizedDescription` property.
+1. **error**: Contains an error object. This parameter is only present in `.ResponseError` logs. Type: `NSError`. You can use this parameter to get human readable error description by accessing `error.localizedDescription` property.
 
