@@ -1,5 +1,3 @@
-## Logging with Moa
-
 Sometimes it is useful to see when images are loaded or to find out why they aren't. If you assign a closure to `Moa.logger` property it will be called during these events:
 
 * HTTP request is sent.
@@ -27,7 +25,7 @@ This logging closure receives four parameters:
 1. **statusCode**: An HTTP status code where applicable: 200, 404 etc. Type: `Int`.
 1. **error**: Contains an error object. This parameter is only present in `.ResponseError` logs. Type: `NSError`. You can use this parameter to get human readable error description by accessing `error.localizedDescription` property.
 
-### Logging to console
+## Logging to console
 
 If you need to quickly log moa activity to console you can use this pre-made closure `MoaConsoleLogger`.
 
