@@ -1,11 +1,11 @@
 ## Logging with Moa
 
-Sometimes it is useful to see when exactly images are loaded or to find out why they aren't. If you assign a closure to `Moa.logger` property it will be called during these events:
+Sometimes it is useful to see when images are loaded or to find out why they aren't. If you assign a closure to `Moa.logger` property it will be called during these events:
 
 * HTTP request is sent.
 * Image is successfully received.
 * Error occurred.
-* Request is cancelled.
+* Request is canceled.
 
 ```Swift
 Moa.logger = { logType, url, statusCode, error in
