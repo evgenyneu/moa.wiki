@@ -1,0 +1,22 @@
+## Logging with Moa
+
+Sometimes it is useful to see when exactly images are loaded or to find out why they aren't. If you assign a closure to `Moa.logger` property it will be called during these events:
+
+* HTTP request is sent.
+* Image is successfully received.
+* Error occurred.
+* Request is cancelled.
+
+```Swift
+Moa.logger = { logType, url, statusCode, error in
+      
+}
+```
+
+This logging closure receives four parameters:
+
+1. **logType**: A type of the log event. Type: `MoaLogType`. Possible values: `.RequestSent`, `.RequestCancelled`, `.ResponseSuccess`, `.ResponseError`.
+1. **url**: URL of the image request. Type: `String`.
+1. **statusCode**: An HTTP status code where applicable: 200, 404 etc. Type: `Int`.
+1. **error**: Contains an error object. It is nil for all log types except `.ResponseError`. Type: `NSError`. You can use this parameter to get human readable error description by accessing `error.localizedDescription` property.
+
