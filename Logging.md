@@ -9,7 +9,12 @@ Sometimes it is useful to see when exactly images are loaded or to find out why 
 
 ```Swift
 Moa.logger = { logType, url, statusCode, error in
-      
+  switch type {
+    case .RequestSent: print("GET \(url)")
+    case .RequestCancelled: print("Cancelled \(url)")
+    case .ResponseSuccess: print("Success \(url)")
+    case .ResponseError: print("Error \(url) \(error?.localizedDescription)")
+  } 
 }
 ```
 
@@ -19,4 +24,3 @@ This logging closure receives four parameters:
 1. **url**: URL of the image request. Type: `String`.
 1. **statusCode**: An HTTP status code where applicable: 200, 404 etc. Type: `Int`.
 1. **error**: Contains an error object. This parameter is only present in `.ResponseError` logs. Type: `NSError`. You can use this parameter to get human readable error description by accessing `error.localizedDescription` property.
-
