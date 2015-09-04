@@ -14,13 +14,13 @@ Moa.logger = { logType, url, statusCode, error in
   case .RequestCancelled: print("Cancelled \(url)")
   case .ResponseSuccess: print("Success \(url)")
   case .ResponseError:
-    var errorDescrition = ""
+    var errorDescription = ""
         
     if let error = error {
-      errorDescrition = error.localizedDescription
+      errorDescription = error.localizedDescription
     }
         
-    print("Error \(url) \(errorDescrition)")
+    print("Error \(url) \(errorDescription)")
   } 
 }
 ```
