@@ -20,3 +20,22 @@ If you are using CocoaPods add this text to your Podfile and run `pod install`.
     target 'Your target name'
     pod 'moa', '~> 3.0'
 
+## Swift 1.2
+
+*Library version / git tag:* 1.0.50
+
+
+#### Add source (iOS 7+)
+
+Simply add [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/1.0.50/Distrib/MoaDistrib.swift) file into your Xcode project.
+
+#### Setup with Carthage (iOS 8+)
+
+Alternatively, add `github "evgenyneu/moa" ~> 1.0` to your Cartfile and run `carthage update`.
+
+#### Setup with CocoaPods (iOS 8+)
+
+If you are using CocoaPods add this text to your Podfile and run `pod install`.
+
+    use_frameworks!
+    pod 'moa', '~> 1.0'
