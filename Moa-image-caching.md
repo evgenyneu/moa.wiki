@@ -11,17 +11,17 @@ This is useful when you control the web server and can configure its image cachi
 
 ```Swift
 // By default images are cached according to their response HTTP headers.
-Moa.settings.cache.requestCachePolicy = .UseProtocolCachePolicy
+Moa.settings.cache.requestCachePolicy = .useProtocolCachePolicy
 ```
 
 
 #### Force caching on client side
 
-If you don't control the server you can set the `requestCachePolicy` setting to `.ReturnCacheDataElseLoad`. It will load the images from local cache regardless of their age and expiration date.
+If you don't control the server you can set the `requestCachePolicy` setting to `.returnCacheDataElseLoad`. It will load the images from local cache regardless of their age and expiration date.
 
 ```Swift
 // Use local cache regardless of response HTTP headers.
-Moa.settings.cache.requestCachePolicy = .ReturnCacheDataElseLoad
+Moa.settings.cache.requestCachePolicy = .returnCacheDataElseLoad
 ```
 
 
