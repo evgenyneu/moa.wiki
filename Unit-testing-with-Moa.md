@@ -68,4 +68,16 @@ Alternatively, one can send error responses to all future requests automatically
 ```Swift
 MoaSimulator.autorespondWithError("35px.jpg")
 ```
+
+### Removing moa simulator
+
+Call `MoaSimulator.clear()` after the unit test to stop using the simulator and use the real moa downloader.
+
+```Swift
+override func tearDown() {
+  super.tearDown()
+
+  MoaSimulator.clear()
+}
+```
  
