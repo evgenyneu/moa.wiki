@@ -71,7 +71,7 @@ MoaSimulator.autorespondWithError("35px.jpg")
 
 ### Removing moa simulator
 
-Call `MoaSimulator.clear()` after the unit test to stop using the simulator and use the real moa downloader.
+Call `MoaSimulator.clear()` after the unit test to stop using the simulator and use the real moa downloader in subsequent tests.
 
 ```Swift
 override func tearDown() {
