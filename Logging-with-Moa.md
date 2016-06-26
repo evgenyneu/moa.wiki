@@ -30,7 +30,14 @@ This logging closure receives four parameters:
 If you need to quickly log moa activity to console you can use this pre-made function `MoaConsoleLogger`.
 
 ```Swift
+// Log to console
 Moa.logger = MoaConsoleLogger
+
+// Load an image
+imageView.moa.url = "https://bit.ly/moa_image"
+
+// Attempt to load a missing image
+imageView.moa.url = "https://bit.ly/moa_image_missing.jpg"
 ```
 
 <img src='https://raw.githubusercontent.com/evgenyneu/moa/master/Graphics/screenshots/logging_to_console_moa_swift_2.png' alt='Logging to console with moa' width='541'>
