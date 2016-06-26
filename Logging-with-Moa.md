@@ -32,3 +32,5 @@ If you need to quickly log moa activity to console you can use this pre-made fun
 ```Swift
 Moa.logger = MoaConsoleLogger
 ```
+
+<img src='https://raw.githubusercontent.com/evgenyneu/moa/master/Graphics/screenshots/logging_to_console_moa_swift_2.png' alt='Logging to console with moa' width='541'>
