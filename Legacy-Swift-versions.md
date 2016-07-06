@@ -10,7 +10,7 @@ File: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/Moa
 
 Carthage: `github "evgenyneu/moa" ~> 4.0`
 
-CocoaPods: pod 'moa', '~> 4.0'
+CocoaPods: `pod 'moa', '~> 4.0'`
 
 ## Swift 2.2
 
