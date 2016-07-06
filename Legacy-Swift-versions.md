@@ -6,11 +6,11 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 4.0.0
 
-**File**: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/MoaDistrib.swift)
+*File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/MoaDistrib.swift)
 
-**Carthage**: `github "evgenyneu/moa" ~> 4.0`
+*Carthage*: `github "evgenyneu/moa" ~> 4.0`
 
-**CocoaPods**: `pod 'moa', '~> 4.0'`
+*CocoaPods*: `pod 'moa', '~> 4.0'`
 
 ## Swift 2.2
 
