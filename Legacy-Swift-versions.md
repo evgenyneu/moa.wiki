@@ -2,7 +2,7 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 3.0 Xcode 8 beta
 
-#### Xcode 8 Beta 1
+#### Xcode 8 beta 1
 
 *Library version / git tag:* 4.0.0
 
