@@ -6,22 +6,18 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 4.0.0
 
-*File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/MoaDistrib.swift)
-
-*Carthage*: `github "evgenyneu/moa" ~> 4.0`
-
-*CocoaPods*: `pod 'moa', '~> 4.0'`
+* *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/MoaDistrib.swift)
+* *Carthage*: `github "evgenyneu/moa" ~> 4.0`
+* *CocoaPods*: `pod 'moa', '~> 4.0'`
 
 ## Swift 2.2
 
 
 *Library version / git tag:* 3.0.0
 
-*File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/3.0.0/Distrib/MoaDistrib.swift)
-
-*Carthage*: `github "evgenyneu/moa" ~> 3.0`
-
-*CocoaPods*: `pod 'moa', '~> 3.0'`
+* *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/3.0.0/Distrib/MoaDistrib.swift)
+* *Carthage*: `github "evgenyneu/moa" ~> 3.0`
+* *CocoaPods*: `pod 'moa', '~> 3.0'`
 
 
 ## Swift 1.2
@@ -29,8 +25,6 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 1.0.50
 
-*File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/1.0.50/Distrib/MoaDistrib.swift)
-
-*Carthage*: `github "evgenyneu/moa" ~> 1.0`
-
-*CocoaPods*: `pod 'moa', '~> 1.0'`
+* *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/1.0.50/Distrib/MoaDistrib.swift)
+* *Carthage*: `github "evgenyneu/moa" ~> 1.0`
+* *CocoaPods*: `pod 'moa', '~> 1.0'`
