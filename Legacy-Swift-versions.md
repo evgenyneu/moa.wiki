@@ -4,7 +4,7 @@ Use the following setup instructions for the previous versions of the library if
 
 #### Xcode 8 beta 3
 
-*Library version / git tag:* 5.0.0
+*Library version / git tag:* 6.0.0
 
 * *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/6.0.0/Distrib/MoaDistrib.swift)
 * *Carthage*: `github "evgenyneu/moa" ~> 6.0`
