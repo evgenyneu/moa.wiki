@@ -35,4 +35,9 @@ Moa.settings.cache.memoryCapacityBytes = 20 * 1024 * 1024
 
 // Change disk cache size. Default is 100 MB.
 Moa.settings.cache.diskCapacityBytes = 100 * 1024 * 1024
+
+// Change the name of the sub-directory for the cached images
+// for sharing cache with the rest of your app.
+// Default is "moaImageDownloader".
+Moa.settings.cache.diskPath = "MyAppSharedCache"
 ```
