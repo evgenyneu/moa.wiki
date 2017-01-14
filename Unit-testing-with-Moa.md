@@ -4,7 +4,6 @@ Here is how to simulate image download in unit tests with Moa.
 ```Swift
 override func tearDown() {
   super.tearDown()
-
   MoaSimulator.clear()
 }
 
@@ -21,8 +20,8 @@ func testDownload() {
   XCTAssertEqual("http://site.com/35px.jpg", simulator.downloaders[0].url)
 
   // Simulate server response with the given image
-  let bundle = NSBundle(forClass: self.dynamicType)
-  let image =  UIImage(named: "35px.jpg", inBundle: bundle, compatibleWithTraitCollection: nil)!
+  let bundle = Bundle(for: self.classForCoder)
+  let image =  UIImage(named: "35px.jpg", in: bundle, compatibleWith: nil)!
   simulator.respondWithImage(image)
 
   // Check the image has arrived
