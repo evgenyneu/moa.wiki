@@ -34,8 +34,8 @@ func testDownload() {
 One can call `MoaSimulator.autorespondWithImage` to automatically respond to all requests with matching URLs.
 
 ```Swift
-let bundle = NSBundle(forClass: self.dynamicType)
-let image =  UIImage(named: "35px.jpg", inBundle: bundle, compatibleWithTraitCollection: nil)!
+let bundle = Bundle(for: self.classForCoder)
+let image =  UIImage(named: "35px.jpg", in: bundle, compatibleWith: nil)!
 
 // Autorespond with the given image to all future request
 let simulator = MoaSimulator.autorespondWithImage("35px.jpg", image: image)
