@@ -1,5 +1,13 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 4.0 Xcode 9
+
+*Library version / git tag:* 9.0.2
+
+* *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/9.0.2/Distrib/MoaDistrib.swift)
+* *Carthage*: `github "evgenyneu/moa" ~> 9.0`
+* *CocoaPods*: `pod 'moa', '~> 9.0'`
+
 
 ## Swift 3.1 Xcode 8.3
 
